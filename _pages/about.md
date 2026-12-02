@@ -100,7 +100,7 @@ redirect_from:
 <div class="publication-grid">
   <article class="publication-card">
     <div class="publication-card__visual">
-      <img src="{{ '/images/publications/shard.jpg' | relative_url }}" alt="Screenshot collection where less specific food-order queries match 1, 9, and 14 relevant screenshots" loading="lazy" decoding="async">
+      <img src="{{ '/images/publications/shard.jpg' | relative_url }}" alt="SHARD construction pipeline: controlled records, query generation, and relevance validation" loading="lazy" decoding="async">
     </div>
     <div class="publication-card__body">
       <span class="publication-card__meta">AAAI 2027</span>
