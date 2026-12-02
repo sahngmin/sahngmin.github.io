@@ -12,14 +12,14 @@ redirect_from:
 
 <p class="hero-kicker">Applied ML · Multimodal AI · On-device systems</p>
 
-<p class="hero-lede">I build compact multimodal agents at <strong>Samsung Electronics</strong> that connect natural-language intent with visual evidence—from <strong>RL post-training</strong> and <strong>cross-modal text–image retrieval</strong> to grounded visual question answering and efficient on-device AI.</p>
+<p class="hero-lede">I am an Applied Scientist at <strong>AWS Professional Services</strong>, where I design, build, deploy, and operate AI solutions for customers. My background spans <strong>RL post-training</strong>, <strong>cross-modal text–image retrieval</strong>, grounded visual question answering, and efficient on-device AI.</p>
 
 <p class="hero-supporting">I earned my Ph.D., M.S., and B.S. in Electrical Engineering from <strong>KAIST</strong>. Across Samsung, Klleon, and KAIST, I have led work from research prototypes to deployed products spanning retrieval-grounded language models, multimodal person clustering, and generative vision.</p>
 
 <div class="impact-strip" aria-label="Career and research highlights">
   <div><strong>9 years</strong><span>research & industry</span></div>
   <div><strong>146+</strong><span>Google Scholar citations</span></div>
-  <div><strong>8</strong><span>peer-reviewed papers</span></div>
+  <div><strong>10</strong><span>peer-reviewed papers</span></div>
   <div><strong>12</strong><span>patent filings & grants</span></div>
 </div>
 
@@ -43,7 +43,7 @@ redirect_from:
     <span class="research-card__index">02</span>
     <h3>Cross-Modal Gallery Agent</h3>
     <div class="research-card__metric"><span>synthetic train &amp; eval examples · 450M SLM</span><strong>200K+</strong></div>
-    <p>Own a 450M-parameter LoRA SLM Query Processor and PEFT-tuned VLM Answer Generator for Samsung's Gallery Agent. Built <strong>200K+</strong> synthetic training and evaluation examples that connect underspecified text requests to OCR, visual, source-app, temporal, and abstention signals.</p>
+    <p>Owned a 450M-parameter LoRA SLM Query Processor and PEFT-tuned VLM Answer Generator for Samsung's Gallery Agent. Built <strong>200K+</strong> synthetic training and evaluation examples that connect underspecified text requests to OCR, visual, source-app, temporal, and abstention signals.</p>
     <ul class="research-card__tags" aria-label="Methods and tools"><li>LoRA</li><li>PEFT</li><li>SLM / VLM</li><li>Synthetic Data</li><li>OCR</li></ul>
   </article>
   <article class="research-card">
@@ -57,7 +57,7 @@ redirect_from:
     <span class="research-card__index">04</span>
     <h3>Retrieval Evaluation</h3>
     <div class="research-card__metric"><span>screens (SHARD) · queries (SpreadRAG)</span><strong>10,275 · 31,089</strong></div>
-    <p>Built <strong>SHARD</strong>, a 10,275-screen benchmark for underspecified screenshot retrieval, and <strong>SpreadRAG</strong>, a 31,089-query stress test for retrieval when multi-hop evidence is dispersed.</p>
+    <p>Built <strong>SHARD</strong>, a 10,275-screen benchmark for underspecified screenshot retrieval, and <strong>SpreadRAG</strong>, a 31,089-query stress test for retrieval when multi-hop evidence is dispersed. Both were accepted to <strong>AAAI 2027</strong>.</p>
     <ul class="research-card__tags" aria-label="Methods and tools"><li>Benchmarking</li><li>Screenshot Retrieval</li><li>Multi-hop RAG</li></ul>
   </article>
 </div>
@@ -67,10 +67,16 @@ redirect_from:
 
 <div class="career-grid">
   <article class="career-card">
-    <span class="career-card__date">NOV. 2023–PRESENT · SEOUL</span>
+    <span class="career-card__date">NOV. 2026–PRESENT</span>
+    <h3>AWS Professional Services</h3>
+    <p class="career-card__role">Applied Scientist</p>
+    <p>As an AI/ML consultant, design, build, deploy, and operate end-to-end AI solutions for AWS customers.</p>
+  </article>
+  <article class="career-card">
+    <span class="career-card__date">NOV. 2023–OCT. 2026 · SEOUL</span>
     <h3>Samsung Electronics</h3>
     <p class="career-card__role">AI/ML Researcher</p>
-    <p>Own compact SLM/VLM components for Gallery Agent across RL post-training, cross-modal retrieval, grounded QA, synthetic data, and on-device deployment.</p>
+    <p>Owned compact SLM/VLM components for Gallery Agent across RL post-training, cross-modal retrieval, grounded QA, synthetic data, and on-device deployment.</p>
   </article>
   <article class="career-card">
     <span class="career-card__date">AUG. 2022–OCT. 2023 · SEOUL</span>
@@ -92,6 +98,26 @@ redirect_from:
 ### Peer-Reviewed
 
 <div class="publication-grid">
+  <article class="publication-card">
+    <div class="publication-card__visual">
+      <img src="{{ '/images/publications/shard.jpg' | relative_url }}" alt="Screenshot collection where less specific food-order queries match 1, 9, and 14 relevant screenshots" loading="lazy" decoding="async">
+    </div>
+    <div class="publication-card__body">
+      <span class="publication-card__meta">AAAI 2027</span>
+      <h4>SHARD: A Diagnostic Benchmark for Screenshot Retrieval under Varying Query Specificity</h4>
+      <p><strong>S. M. Yoo</strong>, C. Jeong</p>
+    </div>
+  </article>
+  <article class="publication-card">
+    <div class="publication-card__visual">
+      <img src="{{ '/images/publications/spreadrag.jpg' | relative_url }}" alt="Single query vector retrieving all gold passages at low evidence spread but only distractors at high spread" loading="lazy" decoding="async">
+    </div>
+    <div class="publication-card__body">
+      <span class="publication-card__meta">AAAI 2027</span>
+      <h4>SpreadRAG: Geometric Bottleneck of Single-Vector Retrieval in Multi-Hop RAG</h4>
+      <p><strong>S. M. Yoo</strong>, S. Kwon</p>
+    </div>
+  </article>
   <article class="publication-card">
     <a class="publication-card__visual" href="https://openaccess.thecvf.com/content/WACV2026/papers/Yoo_Beyond_Faces_A_Multimodal_Person_Clustering_for_Unconstrained_Environments_WACV_2026_paper.pdf" aria-label="Open Beyond Faces paper">
       <img src="{{ '/images/publications/beyond-faces.jpg' | relative_url }}" alt="Comparison of person clustering results across photo galleries" loading="lazy" decoding="async">
